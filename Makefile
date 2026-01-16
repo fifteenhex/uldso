@@ -26,7 +26,7 @@ checkarch:
 	fi
 
 uld.so.1: $(OBJS)
-	$(CROSS_COMPILE)gcc $(LDFLAGS) $(CFLAGS) -o uld.so.1 $(OBJS)
+	$(CROSS_COMPILE)gcc $(LDFLAGS) $(CFLAGS) -o uld.so.1 $(OBJS) -lgcc
 
 .S.o:
 	$(CROSS_COMPILE)gcc $(CFLAGS) -c $<
